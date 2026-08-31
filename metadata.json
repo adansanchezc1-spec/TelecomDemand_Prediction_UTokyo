@@ -1,0 +1,11 @@
+{
+  "project": "TelecomDemand_Prediction_UTokyo",
+  "version": "1.0.0",
+  "program": "CGI Global · Universidad de Tokio (Japón)",
+  "author": "Adán Y. Sánchez Cubillos",
+  "email": "adansanchez@hotmail.com",
+  "technologies": ["Python", "Scikit-Learn", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Pytest"],
+  "pdco_phase": "OPERATIONS",
+  "sdlc_stage": "deployment",
+  "last_updated": "2026-08-31"
+}
